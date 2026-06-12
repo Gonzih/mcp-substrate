@@ -1,0 +1,59 @@
+{
+  "name": "@gonzih/mcp-substrate",
+  "version": "0.0.1",
+  "description": "Production infrastructure for stateful MCP servers — session stores, leader election, stdio safety, per-session auth",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "peerDependencies": {
+    "@modelcontextprotocol/sdk": ">=1.0.0",
+    "zod": "^3.0.0 || ^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "ioredis": {
+      "optional": true
+    }
+  },
+  "optionalDependencies": {
+    "ioredis": "^5.0.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "@types/node": "^22.0.0",
+    "ioredis": "^5.4.2",
+    "ioredis-mock": "^8.9.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.3",
+    "zod": "^3.25.28"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "redis",
+    "session",
+    "kubernetes",
+    "stateful",
+    "leader-election"
+  ],
+  "author": "Maksim Soltan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gonzih/mcp-substrate.git"
+  }
+}

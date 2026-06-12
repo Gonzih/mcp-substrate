@@ -1,0 +1,9 @@
+src/
+tests/
+*.tgz
+tsconfig.json
+vitest.config.ts
+PLAN.md
+TODO.md
+.git/
+node_modules/
