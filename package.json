@@ -1,6 +1,6 @@
 {
   "name": "@gonzih/mcp-substrate",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "Production infrastructure for stateful MCP servers — session stores, leader election, stdio safety, per-session auth",
   "type": "module",
   "main": "./dist/index.js",
